@@ -1,0 +1,27 @@
+[tool.poetry]
+name = "mr-assist"
+version = "1.0.0"
+description = "AI-powered merge request review assistant with human-in-the-loop approval"
+authors = ["Gurmehak Chadha <gurmehak.chadha@gmail.com>"]
+readme = "README.md"
+license = "MIT"
+keywords = ["gitlab", "merge-request", "code-review", "gemini", "ai"]
+
+[tool.poetry.dependencies]
+python = ">=3.11,<4.0"
+click = "^8.1.8"
+requests = "^2.32.3"
+pyyaml = "^6.0"
+python-dotenv = "^1.0.1"
+google-genai = ">=1.0.0"
+
+[tool.poetry.dev-dependencies]
+pre-commit = "^4.0.1"
+pytest = "^8.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.poetry.scripts]
+mr-assist = "mr_assist.cli:main"

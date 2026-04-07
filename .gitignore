@@ -1,0 +1,9 @@
+services
+*.ipynb
+.env
+__pycache__
+*.pyc
+.venv/
+.idea/
+dist/
+*.egg-info/
